@@ -12,6 +12,9 @@ body {
   max-width: 1000px;
   margin: 0 auto;
   transform: rotate(0.05deg);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 a {
@@ -358,7 +361,8 @@ article time {
   text-align: center;
   color: #999;
   font-size: 14px;
-  margin: 60px 0 0;
+  margin-top: auto;
+  padding-top: 60px;
 }
 
 .site-footer p {
