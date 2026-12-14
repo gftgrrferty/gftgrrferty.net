@@ -44,14 +44,8 @@ title: "Island Image"
 
 <section class="app-section app-update">
   <h2>アップデート</h2>
-  <p class="app-ver"><span class="ver">バージョン 1.2</span><time datetime="2026-10-31">2026年10月31日</time></p>
+  <p class="app-ver"><span class="ver">バージョン 1.3</span><time datetime="2026-12-03">2026年12月3日</time></p>
   <ul>
-    <li>ノートの編集画面を追加しました</li>
-    <li>Dynamic Islandの周りの色を変更できるようにしました</li>
-    <li>サブ画像を追加できるようにしました</li>
-    <li>ライブアクティビティの切り替えをできるようにしました</li>
-    <li>iPhone Duoに対応しました</li>
-    <li>ノートが消えてしまう事があるバグを修正しました</li>
-    <li>OSの最小要件がiOS 27.1になりました</li>
+    <li>ショートカットからライブアクティビティを開始するときに失敗することがあるバグを修正しました</li>
   </ul>
 </section>
