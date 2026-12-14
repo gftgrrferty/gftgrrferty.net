@@ -399,6 +399,13 @@ article time {
   max-width: 560px;
 }
 
+.store-btns {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
 .store-btn {
   display: inline-flex;
   align-items: center;
