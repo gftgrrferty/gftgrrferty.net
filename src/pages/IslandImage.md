@@ -11,7 +11,7 @@ title: "Island Image"
   <p class="lead">Dynamic Islandに好きな画像を置けるiOSアプリです</p>
   <div class="store-btns">
     <a class="store-badge" href="https://apps.apple.com/app/island-image/id6790819924">
-      <img src="/assets/badges/app-store-jp.svg" alt="App Storeからダウンロード">
+      <img class="app-store-badge" src="/assets/badges/app-store-jp.svg" alt="App Storeからダウンロード">
     </a>
     <a class="store-badge" href="https://altstore.io/source/alt.gftgrrferty.net/source.json?app=net.abidaze.Island-Image">
       <picture>
