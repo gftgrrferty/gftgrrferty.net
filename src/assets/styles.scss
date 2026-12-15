@@ -413,11 +413,6 @@ article time {
   display: block;
 }
 
-@media (prefers-color-scheme: dark) {
-  .app-store-badge {
-    filter: invert(1);
-  }
-}
 
 .store-btn {
   display: inline-flex;
