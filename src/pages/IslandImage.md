@@ -15,8 +15,8 @@ title: "Island Image"
       <span>App Storeからダウンロード</span>
     </a>
     <a class="store-btn" href="altstore-pal://source?url=https://alt.gftgrrferty.net/source.json">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2.5 21.5 21h-4.4l-1.7-4.2H8.6L6.9 21H2.5Zm0 7.3 1.9 4.6H10.1Z"/></svg>
-      <span>AltStoreに追加</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5c1.6 5.4 5.1 8.9 10.5 10.5C17.1 13.6 13.6 17.1 12 22.5 10.4 17.1 6.9 13.6 1.5 12 6.9 10.4 10.4 6.9 12 1.5Z"/></svg>
+      <span>AltStoreからダウンロード</span>
     </a>
   </div>
 </div>
