@@ -403,7 +403,14 @@ article time {
   display: flex;
   gap: 12px;
   justify-content: center;
+  align-items: center;
   flex-wrap: wrap;
+}
+
+.store-badge img {
+  height: 54px;
+  width: auto;
+  display: block;
 }
 
 .store-btn {
