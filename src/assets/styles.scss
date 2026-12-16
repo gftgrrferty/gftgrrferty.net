@@ -12,6 +12,9 @@ body {
   max-width: 1000px;
   margin: 0 auto;
   transform: rotate(0.05deg);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 a {
@@ -85,7 +88,7 @@ img {
 .profile .hstack {
   flex-direction: row;
   justify-content: center;
-  gap: 24px;
+  gap: 16px;
 }
 
 .image {
@@ -358,7 +361,8 @@ article time {
   text-align: center;
   color: #999;
   font-size: 14px;
-  margin: 60px 0 0;
+  margin-top: auto;
+  padding-top: 60px;
 }
 
 .site-footer p {
@@ -394,6 +398,21 @@ article time {
   margin: 0 auto 26px;
   max-width: 560px;
 }
+
+.store-btns {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.store-badge img {
+  height: 48px;
+  width: auto;
+  display: block;
+}
+
 
 .store-btn {
   display: inline-flex;
@@ -809,15 +828,25 @@ article time {
   text-align: center;
 }
 
+// ノート記事：軸は左に1本、階層はタイトル＞見出し＞本文
 body > article {
-  text-align: center;
-}
-
-body > article ul {
-  display: inline-block;
   text-align: left;
+  max-width: 720px;
+  margin: 0 auto;
 }
 
 body > article time {
   display: block;
+  margin: 0 0 40px;
+}
+
+// 本文中の見出しはタイトルより一段小さく
+body > article h1 ~ h1 {
+  font-size: 22px;
+  margin: 48px 0 12px;
+}
+
+body > article h2 {
+  font-size: 20px;
+  margin: 40px 0 12px;
 }
